@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="670" viewBox="0 0 560 670">
+  <defs>
+    <linearGradient id="coral" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff7b63"/>
+      <stop offset="1" stop-color="#e94f43"/>
+    </linearGradient>
+    <linearGradient id="teal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#43c8c7"/>
+      <stop offset="1" stop-color="#1fa9ad"/>
+    </linearGradient>
+    <linearGradient id="cream" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fffaf0"/>
+      <stop offset="1" stop-color="#f4ead5"/>
+    </linearGradient>
+    <radialGradient id="lens" cx="38%" cy="32%" r="68%">
+      <stop offset="0" stop-color="#70899b"/>
+      <stop offset="0.28" stop-color="#273744"/>
+      <stop offset="0.72" stop-color="#10171d"/>
+      <stop offset="1" stop-color="#050709"/>
+    </radialGradient>
+    <filter id="softShadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="5" result="blur"/>
+      <feOffset dy="5" result="offset"/>
+      <feColorMatrix in="offset" type="matrix" values="0 0 0 0 0.20 0 0 0 0 0.13 0 0 0 0 0.07 0 0 0 .20 0"/>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <g filter="url(#softShadow)">
+    <!-- Fixed shell silhouette: top body + left rail + bottom body; right picture side stays open. -->
+    <path d="M42 152
+             Q42 116 78 116
+             H180 L206 80 Q214 68 229 68 H333 Q348 68 356 80 L382 116
+             H474 Q510 116 510 152
+             V238 H470 V492 H510 V550
+             Q510 592 468 592 H84 Q42 592 42 550 Z"
+          fill="url(#cream)" stroke="#c99225" stroke-width="7" stroke-linejoin="round"/>
+
+    <!-- Coral camera crown. -->
+    <path d="M49 157 Q49 123 82 123 H184 L210 88 Q216 78 230 78 H332 Q346 78 352 88 L378 123 H470 Q503 123 503 157 V211 H49 Z"
+          fill="url(#coral)" stroke="#f6cf72" stroke-width="4"/>
+
+    <!-- Decorative controls. -->
+    <path d="M92 123 V93 Q92 84 101 84 H145 Q154 84 154 93 V123" fill="#f2b928" stroke="#d0931e" stroke-width="4"/>
+    <path d="M103 91 V118 M116 91 V118 M129 91 V118 M142 91 V118" stroke="#fff0a7" stroke-width="3"/>
+    <rect x="392" y="96" width="68" height="22" rx="9" fill="#22afb2" stroke="#f8d36f" stroke-width="4"/>
+    <rect x="79" y="139" width="64" height="54" rx="10" fill="#f6c643" stroke="#f8dc86" stroke-width="4"/>
+    <rect x="91" y="149" width="40" height="34" rx="6" fill="#22aeb2" stroke="#087d82" stroke-width="4"/>
+    <path d="M91 160 H131 M104 149 V183 M118 149 V183" stroke="#f8d36f" stroke-width="3" opacity=".85"/>
+    <circle cx="442" cy="168" r="19" fill="#ffd34d" stroke="#fff0a4" stroke-width="4"/>
+
+    <!-- Lens. -->
+    <circle cx="281" cy="126" r="69" fill="#f7cf6d" stroke="#ba7c17" stroke-width="4"/>
+    <circle cx="281" cy="126" r="56" fill="#25b8ba" stroke="#fff5d2" stroke-width="8"/>
+    <circle cx="281" cy="126" r="41" fill="#11191e" stroke="#d59b2c" stroke-width="5"/>
+    <circle cx="281" cy="126" r="30" fill="url(#lens)"/>
+    <ellipse cx="270" cy="114" rx="9" ry="6" fill="#d8f2ef" opacity=".55"/>
+
+    <!-- Blank backing continues through the open-right mouth; no divider at the window edge. -->
+    <path d="M99 242 H510 V488 H99 Q86 488 86 475 V255 Q86 242 99 242 Z" fill="#fffdf7"/>
+
+    <!-- Gold U-shaped viewport frame; deliberately no right vertical segment. -->
+    <path d="M84 232 H470 M84 232 V498 M84 498 H470" fill="none" stroke="#c99225" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M88 238 H470 M90 238 V492 M88 492 H470" fill="none" stroke="#ffe6a0" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Short upper/lower guide jaws defining the open-right exit mouth. -->
+    <path d="M454 232 H510 M454 498 H510" stroke="#c99225" stroke-width="15" stroke-linecap="round"/>
+    <path d="M458 238 H506 M458 492 H506" stroke="#ffe6a0" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Turquoise lower band. -->
+    <path d="M50 517 H502 V550 Q502 584 468 584 H84 Q50 584 50 550 Z" fill="url(#teal)" stroke="#f6cf72" stroke-width="4"/>
+    <circle cx="103" cy="550" r="17" fill="#ffd247" stroke="#fff0a5" stroke-width="4"/>
+    <circle cx="448" cy="550" r="14" fill="#f05b48" stroke="#fff0a5" stroke-width="4"/>
+    <path d="M225 543 H343 M225 559 H343" stroke="#f9d66f" stroke-width="9" stroke-linecap="round"/>
+    <path d="M225 543 H343 M225 559 H343" stroke="#fff1a5" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>

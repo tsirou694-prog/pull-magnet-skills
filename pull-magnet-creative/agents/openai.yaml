@@ -1,0 +1,14 @@
+interface:
+  display_name: 抽拉冰箱贴·创意版
+  short_description: 根据当前照片设计专属创意外观，同时锁定可靠完整的右向抽拉结构
+  default_prompt: Use $pull-magnet-creative to create a photo-specific creative shell
+    and a reliable right-pull fridge magnet MP4 from this photo.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

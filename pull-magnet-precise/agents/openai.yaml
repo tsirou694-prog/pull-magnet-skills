@@ -1,0 +1,14 @@
+interface:
+  display_name: 抽拉冰箱贴·精准版
+  short_description: 使用固定中性壳，完整适配竖图并严格校验原图与抽拉尺寸
+  default_prompt: Use $pull-magnet-precise to preserve this portrait photo inside
+    the fixed neutral shell and create a size-locked right-pull video.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

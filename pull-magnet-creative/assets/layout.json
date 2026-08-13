@@ -1,0 +1,22 @@
+{
+  "base_canvas": [1080, 1350],
+  "background": [248, 244, 237, 255],
+  "shell_size": [560, 670],
+  "shell_position": [30, 330],
+  "window": [94, 246, 458, 484],
+  "slot_edge_x": 510,
+  "tab": {
+    "width": 62,
+    "height": 82,
+    "overlap": 6,
+    "radius": 11,
+    "fill": [236, 83, 67, 255],
+    "outline": [201, 146, 37, 255]
+  },
+  "timing": {
+    "closed_end": 0.11,
+    "pull_end": 0.42,
+    "open_end": 0.60,
+    "return_end": 0.91
+  }
+}
